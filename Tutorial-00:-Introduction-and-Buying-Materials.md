@@ -117,7 +117,8 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
     - You can get these from your local home improvement or electrical store
     
 - ### FAST Pinball starter bundle
-    [<img src="https://store.fastpinball.com/uploads/1/3/0/3/130341745/s127457912893931778_p33_i9_w1280.jpeg?width=1200">](example) 
+     <img src="https://store.fastpinball.com/uploads/1/3/0/3/130341745/s127457912893931778_p33_i9_w1280.jpeg?width=1200" alt="drawing" width="300"/>
+
     - Purpose: Bundles together starting material needed to solid state pinball machine in a modern way. Geared towards homebrewers.
     - Link: https://store.fastpinball.com/product/fast-starter-bundle-power/33?cs=true&cst=custom
     - Individual components:
@@ -153,8 +154,7 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
     ---
 
 ### Power Entry Module (Optional)
-  ![Power entry module](https://www.westfloridacomponents.com/mm5/graphics/H06/PS0SXDHXA.jpg)
-  <img src="https://www.westfloridacomponents.com/mm5/graphics/H06/PS0SXDHXA.jpg" alt="drawing" width="200"/>
+  <img src="https://www.westfloridacomponents.com/mm5/graphics/H06/PS0SXDHXA.jpg" alt="drawing" width="300"/>
 
   - Purpose: Exposes AC cord connection, a power switch, and typically comes with a fuse, or at least a place to put a fuse
   - Instead of cutting up an exposed AC cord and connecting that manually to a fuse and PSU, this provides an easy way
@@ -163,7 +163,7 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
   - If you go with this, don't buy the Exposed wire extension cord, box cutter, fuse holder. You won't need them
 
 ### AC Power Cord (Optional)
-![AC power cord](https://i5.walmartimages.com/asr/63c2a7f3-abcd-4826-9767-15517be9e4b3.0fbe4535392d6e36f1be54f617e6e958.jpeg?odnHeight=612&odnWidth=612&odnBg=FFFFFF)
+<img src="https://i5.walmartimages.com/asr/63c2a7f3-abcd-4826-9767-15517be9e4b3.0fbe4535392d6e36f1be54f617e6e958.jpeg?odnHeight=612&odnWidth=612&odnBg=FFFFFF" alt="drawing" width="300"/>
 
 - Purpose: Used with entry module listed above
 - It's likely the kind that you plug into a computer monitor for power.
