@@ -173,13 +173,7 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
 
 1. Order all the gear and materials listed above
 1. Wait
-        
-
-## Conclusion
-
-- After a few more tutorials, we will actually get into setting up the PSUs and FAST boards. The reason I won't immediately jump into it is that the FAST products _may_ take a while to ship. In the meantime, we can  cover some much needed knowledge. There will be more parts to purchase, so read ahead
-- Move on to the next tutorial, as we will go over soldering. It is needed for pinball making. The wires shouldn't take too long to arrive. If you are really jonesing to get started and need practice wire, pick some up at the local store. It doesn't matter what guage for practicing.
-- While you wait for the gear to be delivered, watch some videos on electricity if you are unfamiliar with electrical engineering concepts or need to brush up on them from your high school or university classes of yester-year :)
+1. While you wait for the gear to be delivered, watch some videos on electricity if you are unfamiliar with electrical engineering concepts or need to brush up on them from your high school or university classes of yester-year :)
     - I'm a big fan of Engineering Mindset's videos:
         - Here are some videos to get started but I recommend checking out their other videos as well as other channels' videos you find
             - https://www.youtube.com/watch?v=mc979OhitAg&list=PLWv9VM947MKjuqlJVp5m_Edf66SrFSHx2
@@ -189,6 +183,13 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
             - https://www.youtube.com/watch?v=P-W42tk-fWc
             - https://www.youtube.com/watch?v=w82aSjLuD_8
             - https://www.youtube.com/watch?v=X4EUwTwZ110
+        
+
+## Conclusion
+
+- After a few more tutorials, we will actually get into setting up the PSUs and FAST boards. The reason I won't immediately jump into it is that the FAST products _may_ take a while to ship. In the meantime, we can  cover some much needed knowledge. There will be more parts to purchase, so read ahead
+- Move on to the next tutorial, as we will go over soldering. It is needed for pinball making. The wires shouldn't take too long to arrive. If you are really jonesing to get started and need practice wire, pick some up at the local store. It doesn't matter what guage for practicing.
+
 
 ### Acknowledgements
 - [thepinballroom youtube channel](https://www.youtube.com/channel/UCx8P46g5EkVZ_h3oFdfVfVA) was what led me to start building a pinball machine
