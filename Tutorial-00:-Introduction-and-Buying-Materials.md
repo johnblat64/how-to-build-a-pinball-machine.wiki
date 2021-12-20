@@ -47,6 +47,8 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
 
 
 - ### Wire stripper
+    [<img src="https://cdn11.bigcommerce.com/s-t4yqg98af9/products/922286/images/5851706/api5kddcm__04345.1630392913.256.256.jpg?c=2">](example) 
+    [<img src="https://media.distributordatasolutions.com/xlsx-klein/2019q4/5cdcb92151836835c1536984b612a7fe30b7008d-small.png">](example) 
     - Purpose: Used for stripping the insulation off of the wires and revealing the copper inside. The copper will connect to other components, or other wire.
 
     - There are many kinds of wire strippers, but I highly recommend getting one similar to this: https://www.amazon.com/Stripper-Electrical-Klein-Tools-11063W/dp/B00BC39YFQ/ref=sr_1_6?crid=1B9ZEAE13XHF9&keywords=wire+strippers&qid=1639944928&sprefix=wire+strippers%2Caps%2C101&sr=8-6
