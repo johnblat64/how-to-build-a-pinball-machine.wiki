@@ -153,7 +153,8 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
     ---
 
 ### Power Entry Module (Optional)
-  [<img src="https://www.newark.com/productimages/standard/en_US/4735697.jpg>](example) 
+  ![Power entry module](https://www.westfloridacomponents.com/mm5/graphics/H06/PS0SXDHXA.jpg)
+  <img src="https://www.westfloridacomponents.com/mm5/graphics/H06/PS0SXDHXA.jpg" alt="drawing" width="200"/>
 
   - Purpose: Exposes AC cord connection, a power switch, and typically comes with a fuse, or at least a place to put a fuse
   - Instead of cutting up an exposed AC cord and connecting that manually to a fuse and PSU, this provides an easy way
@@ -162,7 +163,8 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
   - If you go with this, don't buy the Exposed wire extension cord, box cutter, fuse holder. You won't need them
 
 ### AC Power Cord (Optional)
-[<img src="https://i5.walmartimages.com/asr/63c2a7f3-abcd-4826-9767-15517be9e4b3.0fbe4535392d6e36f1be54f617e6e958.jpeg?odnHeight=612&odnWidth=612&odnBg=FFFFFF>](example) 
+![AC power cord](https://i5.walmartimages.com/asr/63c2a7f3-abcd-4826-9767-15517be9e4b3.0fbe4535392d6e36f1be54f617e6e958.jpeg?odnHeight=612&odnWidth=612&odnBg=FFFFFF)
+
 - Purpose: Used with entry module listed above
 - It's likely the kind that you plug into a computer monitor for power.
 
