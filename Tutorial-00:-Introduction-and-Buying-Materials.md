@@ -10,7 +10,7 @@
 
 There are many ways to accomplish building a pinball machine, and I initially tried writing out different choices of materials and gear to buy with different accompanying steps. However, it got too complicated to keep in a manageable "how to" format. I will perhaps modify this article in the future, but for now it will be close to the steps that I've personally done , rather than all the possible ways this can be done.
 
-If you want to buy more material than is listed here, check this page for all of the gear and material, as well as what article it is needed for. Each tutorial will try to be as short as possible, so you might want to read ahead and buy materials in advance so you can keep working though them
+If you want to buy more material than is listed here, check [this page](https://github.com/johnblat64/how-to-build-a-pinball-machine/wiki/List-of-Equipment-and-Materials) for all of the gear and material, as well as what article it is needed for. Each tutorial will try to be as short as possible, so you might want to read ahead and buy materials in advance so you can keep working though them
 
 These guides will utilize FAST pinball hardware and MPF (Mission Pinball Framework) for code.  
 
