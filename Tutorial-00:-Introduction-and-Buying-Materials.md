@@ -153,7 +153,7 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
 - Purpose: Used with entry module listed above
 - It's likely the kind that you plug into a computer monitor for power.
 
-## Steps:
+## Steps
 
 1. Order all the gear and materials listed above
 1. Wait
