@@ -1,0 +1,3 @@
+Welcome to the how-to-build-a-pinball-machine wiki!
+
+This repo is really just for housing this wiki, which is a series of articles on how to build a pinball machine. Why here on github? Not really sure to be honest. It was easiest to set up and I can also store MPF code in the repo and reference commits to that code rather than storing individual files.
