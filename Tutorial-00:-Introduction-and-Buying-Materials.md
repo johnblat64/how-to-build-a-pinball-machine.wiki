@@ -54,6 +54,7 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
     - There are many kinds of wire strippers, but I highly recommend getting one similar to this: https://www.amazon.com/Stripper-Electrical-Klein-Tools-11063W/dp/B00BC39YFQ/ref=sr_1_6?crid=1B9ZEAE13XHF9&keywords=wire+strippers&qid=1639944928&sprefix=wire+strippers%2Caps%2C101&sr=8-6
     
 - ### Multimeter (Optional, but highly recommended)
+    [<img src="https://cdn11.bigcommerce.com/s-zkkp2eol/images/stencil/256x256/products/2181/12901/imported-b-055-FLUKE115__12358__22701.1594846565.jpg">](example) 
     - Purpose: Obtaining information about electrical components or circuits
     - Not needed immediately, but I definitely recommend getting one and will reference using it in the following articles
     - Link: https://www.lowes.com/pd/IDEAL-ID-600-Volt-Auto-Range-Multimeter/5000045535
@@ -64,6 +65,8 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
 
 
 - ### 8 Amp Slow blow fuses / MDL fuses / Time-delay fuses
+    [<img src="https://d3at71ghfqf560.cloudfront.net/php/image.php/585/585/graphics/00000001/000117908.jpg">](example) 
+    
     - Purpose: Protects you and the components in the circuit. If too much current flows through the a fuse, it will break, and thus break the circuit. 
     - Too much current can flow through the system during power spikes for example.
     - Slow blow means that the amount of current passing through the circuit must exceed the amperage rating for a specified time duration before it blows. Fast acting fuses, on the other hand will blow almost immediately. A slow blow or fast acting fuse should be chosen based on how frequent power spikes may be in your application, and to how critical they can be. For example, a slight spike over the amperage rating might not cause any damage if just on for a short amount of time.
@@ -86,6 +89,8 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
         > Ive seen about a 3a draw typically when measured on pins. A 4 or 5a fuse seems reasonable— I think sterns might use a 5a? Not that 8a isn’t ok too, but I think you could go lower
         > 
 - ### Fuse Holder:
+    [<img src="https://m.media-amazon.com/images/I/31EBD0oHhjL._AC_.jpg">](example) 
+    [<img src="https://media.province-electric.com/schneider_synd/2021q2/images/small/41d91857312be114d02612a337236a83b2b62dde-small.png">](example) 
     - Purpose: To enclose and hold the fuse
     - Link: https://www.amazon.com/gp/your-account/order-history/ref=ppx_yo_dt_b_search_od?ie=UTF8&ij=&opt=ab&ref_=&search=112-7218553-0804265
     - Make sure whatever one you get is equal or higher than the fuses you have chosen in terms of amperage  
@@ -106,11 +111,13 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
 
     
 - ### Wire caps:
+    [<img src="https://media.distributordatasolutions.com/ideal/2020q3/images/small/505d48483136c06f35b9865bcd853212b9935d8d-small.png">](example) 
     - Purpose: Temporary connections. Eventually you will want to solder and heat shrink to get a more permanant and stable connection, or use another proper connection method for connecting wires together. You may find these helpful throughout the articles, but I'll _try_ to avoid including them in steps.
     - Link: https://www.amazon.com/Bates-Assortment-Electrical-Connectors-Terminal/dp/B08QTYY4M9/ref=sr_1_3?keywords=wire+caps&qid=1639944104&sr=8-3
     - You can get these from your local home improvement or electrical store
     
 - ### FAST Pinball starter bundle
+    [<img src="https://store.fastpinball.com/uploads/1/3/0/3/130341745/s127457912893931778_p33_i9_w1280.jpeg?width=1200">](example) 
     - Purpose: Bundles together starting material needed to solid state pinball machine in a modern way. Geared towards homebrewers.
     - Link: https://store.fastpinball.com/product/fast-starter-bundle-power/33?cs=true&cst=custom
     - Individual components:
