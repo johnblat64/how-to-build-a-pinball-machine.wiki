@@ -26,7 +26,8 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
 
 ## Gear, Equipment, and Material:
 - ### Wire (18 AWG) Stranded 
-    [<img src="https://m.media-amazon.com/images/I/61LgupJlLkL._AC_SY355_.jpg">](example)
+    <img src="https://m.media-amazon.com/images/I/61LgupJlLkL._AC_SY355_.jpg" alt="drawing" width="200"/>
+
     - Purpose: May be obvious, but electricity will flow through them. [Kind of...](https://www.youtube.com/watch?v=bHIhgxav9LY)
     - Get A LOT of wire as you will run out of wire faster than you think. 100 ft of each might be a good starting point.
     - Colors:
@@ -117,7 +118,7 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
     - You can get these from your local home improvement or electrical store
     
 - ### FAST Pinball starter bundle
-     <img src="https://store.fastpinball.com/uploads/1/3/0/3/130341745/s127457912893931778_p33_i9_w1280.jpeg?width=1200" alt="drawing" width="300"/>
+     <img src="https://store.fastpinball.com/uploads/1/3/0/3/130341745/s127457912893931778_p33_i9_w1280.jpeg?width=1200" alt="drawing" width="500"/>
 
     - Purpose: Bundles together starting material needed to solid state pinball machine in a modern way. Geared towards homebrewers.
     - Link: https://store.fastpinball.com/product/fast-starter-bundle-power/33?cs=true&cst=custom
