@@ -27,6 +27,7 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
 ## Gear, Equipment, and Material:
 - ### Wire (18 AWG) Stranded
 [<img src="https://m.media-amazon.com/images/I/61LgupJlLkL._AC_SY355_.jpg">](example)
+
     - Purpose: May be obvious, but electricity will flow through them. [Kind of...](https://www.youtube.com/watch?v=bHIhgxav9LY)
     - Get A LOT of wire as you will run out of wire faster than you think. 100 ft of each might be a good starting point.
     - Colors:
