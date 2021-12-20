@@ -93,7 +93,7 @@ And lasty, as a disclaimer, get ready to shell out $1000+ in cold hard cash for 
     [<img src="https://m.media-amazon.com/images/I/31EBD0oHhjL._AC_.jpg">](example) 
     [<img src="https://media.province-electric.com/schneider_synd/2021q2/images/small/41d91857312be114d02612a337236a83b2b62dde-small.png">](example) 
     - Purpose: To enclose and hold the fuse
-    - Link: https://www.amazon.com/gp/your-account/order-history/ref=ppx_yo_dt_b_search_od?ie=UTF8&ij=&opt=ab&ref_=&search=112-7218553-0804265
+    - Link: https://www.amazon.com/gp/product/B008UFXLAS/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1
     - Make sure whatever one you get is equal or higher than the fuses you have chosen in terms of amperage  
     ---
     **Note:** There are other types of fuse holders. If you decide to buy one that is not enclosed, be sure to enclose this somehow because if you or something else conductive comes into contact with exposed metal on the circuit while the circuit is powered on, bad things will happen
